@@ -26,4 +26,4 @@
 Get the latest version of the analyzer, check changelogs, and download pre-built binaries or updates directly from the releases page:
 
 👉 **[Access Releases (`../../releases`)](../../releases)**
-                                                
+                                                 
